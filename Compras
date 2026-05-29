@@ -1,0 +1,38 @@
+# eooo = {
+#     "Nombre:":"Capitanazo",
+#     "Trabajo:":"Heroe",
+#     "Edad:":"SI"
+# }
+
+# for key, value in eooo.items():
+#     print(key, value)
+
+listacomprar = {}
+listaFrutas = {
+    "Mango": 2000,
+    "Frutilla": 1400,
+    "Manzana": 1800,}
+
+print("Bienvenido que deseas hacer?")
+print('''
+         1.-Comprar Frutas
+         2.-Revisar Carrito de Compras
+         3.-Devolver Frutas
+         4.-Salir''')
+
+op = int(input())
+match op:
+    case 1:
+        print("Bienvenido que desea comprar?")
+        for fruta, precio in listaFrutas.items():
+            print(fruta, precio)
+        elejFruta = input()
+        if elejFruta.upper() == fruta.upper():
+            print(f"entendido, {fruta} añadido")
+            listacomprar[elejFruta] = 1
+            print(listacomprar)
+    case 2:
+        if listacomprar == {}:
+            print("Aun no compras nada")
+    case 3:
+        print("Bienvenido que desea comprar?")
